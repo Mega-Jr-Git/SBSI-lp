@@ -1,6 +1,7 @@
 export const homeContent = {
   pt: {
-    location: "CAMPO GRANDE · MATO GROSSO DO SUL · 2027",
+    location: "CAMPO GRANDE · MATO GROSSO DO SUL",
+    date: "17–20.05.2027",
     titleLine1: "XXIII Simpósio",
     titleLine2: "Brasileiro",
     titlePrefix1: "de",
@@ -12,7 +13,8 @@ export const homeContent = {
     countdown: { days: "DIAS", hours: "HORAS", min: "MIN", sec: "SEG" },
   },
   en: {
-    location: "CAMPO GRANDE · MATO GROSSO DO SUL · 2027",
+    location: "CAMPO GRANDE · MATO GROSSO DO SUL",
+    date: "05.17–20.2027",
     titleLine1: "XXIII Brazilian",
     titleLine2: "Symposium",
     titlePrefix1: "on",

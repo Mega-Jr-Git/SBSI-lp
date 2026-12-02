@@ -42,9 +42,23 @@
   width: 100%;
 }
 
+.home-section__date {
+  display: block;
+  color: var(--sbsi-orange);
+  font-weight: 700;
+}
+
 @media (min-width: 768px) {
   .home-section__location {
     margin-bottom: 1.5rem;
+  }
+
+  .home-section__date {
+    display: inline;
+  }
+
+  .home-section__date::before {
+    content: " · ";
   }
 }
 

@@ -45,7 +45,10 @@ export default function HomeSection() {
   return (
     <section id="home" className="home-section">
       <div className="home-section__content">
-        <p className="home-section__location">{content.location}</p>
+        <p className="home-section__location">
+          {content.location}
+          <span className="home-section__date">{content.date}</span>
+        </p>
 
         <h1 className="home-section__main-title">
           <span className="home-section__main-title-line">
