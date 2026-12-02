@@ -85,7 +85,7 @@ export const organizationMembers: OrganizationMember[] = [
   },
   {
     id: "maria-istela-machado",
-    name: "Maria Istela",
+    name: "Maria Istela Cagnin",
     role: { pt: "", en: "" },
     institution: { pt: "UFMS", en: "UFMS" },
     group: "local-organization",
