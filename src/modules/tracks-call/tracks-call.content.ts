@@ -36,7 +36,7 @@ export const tracksContent = {
       },
       {
         title: "Indústria e Inovação em SI",
-        date: "11/12/2026",
+        date: "29/01/2027",
         link: tiiSiPath,
       },
       {
@@ -82,7 +82,7 @@ export const tracksContent = {
       },
       {
         title: "Industry and Innovation in IS",
-        date: "Dec 11, 2026",
+        date: "Jan 29, 2027",
         link: tiiSiPath,
       },
       {
