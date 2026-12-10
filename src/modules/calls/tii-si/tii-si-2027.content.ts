@@ -39,8 +39,8 @@ export const tiiSi2027Content: Record<"pt" | "en", CallPageData> = {
     ],
     datesTitle: "Datas Importantes",
     dates: [
-      ["11/12/2026", "Submissão", ""],
-      ["22/02/2027", "Notificação de aceitação aos autores", ""],
+      ["29/01/2027", "Submissão", ""],
+      ["26/02/2027", "Notificação de aceitação aos autores", ""],
       ["19/03/2027", "Entrega da Versão Final", ""],
       ["17 a 20 de maio de 2027", "Realização do SBSI 2027", ""],
     ],
@@ -161,8 +161,8 @@ export const tiiSi2027Content: Record<"pt" | "en", CallPageData> = {
     ],
     datesTitle: "Important Dates",
     dates: [
-      ["Dec 11, 2026", "Submission", ""],
-      ["Feb 22, 2027", "Notification of acceptance to authors", ""],
+      ["Jan 29, 2027", "Submission", ""],
+      ["Feb 26, 2027", "Notification of acceptance to authors", ""],
       ["Mar 19, 2027", "Final Version Submission", ""],
       ["May 17–20, 2027", "SBSI 2027", ""],
     ],
