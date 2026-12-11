@@ -61,9 +61,8 @@ export const nire2027Content: Record<"pt" | "en", CallPageData> = {
     ],
     datesTitle: "Datas importantes",
     dates: [
-      ["11/12/2026", "Registro de artigos", ""],
-      ["18/12/2026", "Submissão dos arquivos", ""],
-      ["22/02/2027", "Notificação", ""],
+      ["29/01/2027", "Submissão dos arquivos", ""],
+      ["26/02/2027", "Notificação", ""],
       ["a definir", "Entrega da versão final", ""],
       ["17 a 20/05/2027", "Realização do SBSI 2027", ""],
     ],
@@ -245,9 +244,8 @@ export const nire2027Content: Record<"pt" | "en", CallPageData> = {
     ],
     datesTitle: "Important dates",
     dates: [
-      ["Dec 11, 2026", "Paper registration", ""],
-      ["Dec 18, 2026", "File submission", ""],
-      ["Feb 22, 2027", "Notification", ""],
+      ["Jan 29, 2027", "File submission", ""],
+      ["Feb 26, 2027", "Notification", ""],
       ["To be announced", "Final version submission", ""],
       ["May 17–20, 2027", "SBSI 2027 dates", ""],
     ],

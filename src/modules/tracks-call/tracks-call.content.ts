@@ -41,8 +41,8 @@ export const tracksContent = {
       },
       {
         title: "Novas Ideias e Resultados Emergentes em SI",
-        label: "Registro do Artigo: ",
-        date: "11/12/2026 – 18/02/2027",
+        label: "Submissão do Artigo: ",
+        date: "29/01/2027",
         link: nirePath,
       },
       {
@@ -87,8 +87,8 @@ export const tracksContent = {
       },
       {
         title: "New Ideas and Emerging Results in IS",
-        label: "Paper Registration: ",
-        date: "Dec 11, 2026 – Feb 18, 2027",
+        label: "Paper Submission: ",
+        date: "Jan 29, 2027",
         link: nirePath,
       },
       {
