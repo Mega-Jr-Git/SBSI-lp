@@ -6,7 +6,8 @@ import type {
 import { tpSi2027Content } from "../tp-si/tp-si-2027.content";
 
 export const ctdgSi2027Links: Record<string, string> = {
-  grandsi: "https://www2.sbc.org.br/ce-si/arquivos/grandsi.pdf",
+  grandsi: "https://books-sol.sbc.org.br/index.php/sbc/catalog/book/28",
+  grandsi2036: "https://books-sol.sbc.org.br/index.php/sbc/catalog/book/183",
   template:
     "https://www.sbc.org.br/wp-content/uploads/2024/07/modelosparapublicaodeartigos.zip",
   submission: "https://jems3.sbc.org.br/ctdg-si2027",
@@ -236,10 +237,9 @@ export const ctdgSi2027Content: Record<"pt" | "en", CallSectionsPageData> = {
                       ),
                       item(
                         "Deve ser apresentada, na visão geral do tema, uma análise da relação do trabalho com o relatório dos Grandes Desafios de Pesquisa em Sistemas de Informação no Brasil 2016 a 2026, disponível em: ",
-                        link(
-                          "grandsi",
-                          "Grandes Desafios de Pesquisa em Sistemas de Informação no Brasil 2016 a 2026",
-                        ),
+                        link("grandsi", ctdgSi2027Links.grandsi),
+                        ", e/ou com o relatório dos Grandes Desafios de Sistemas de Informação no Brasil 2026-2036, disponível em: ",
+                        link("grandsi2036", ctdgSi2027Links.grandsi2036),
                         ".",
                       ),
                     ],
@@ -690,10 +690,9 @@ export const ctdgSi2027Content: Record<"pt" | "en", CallSectionsPageData> = {
                       ),
                       item(
                         "The overview of the topic must present an analysis of how the work relates to the report Grand Research Challenges in Information Systems in Brazil 2016–2026, available at: ",
-                        link(
-                          "grandsi",
-                          "Grand Research Challenges in Information Systems in Brazil 2016–2026",
-                        ),
+                        link("grandsi", ctdgSi2027Links.grandsi),
+                        ", and/or to the report Grand Challenges of Information Systems in Brazil 2026–2036, available at: ",
+                        link("grandsi2036", ctdgSi2027Links.grandsi2036),
                         ".",
                       ),
                     ],
